@@ -1,7 +1,7 @@
 /* =====================================================================
    CONFIGURAÇÃO — edite as duas linhas abaixo
    ===================================================================== */
-const API = "https://api.seudominio.com";   // URL do seu tunnel
+const API = "https://bailey-isbn-into-discharge.trycloudflare.com";   // URL do seu tunnel
 const MODO = "erro";                        // "erro" = pede 2x | "redireto" = manda direto
 
 const DESTINO = "https://www.instagram.com/accounts/login/";
