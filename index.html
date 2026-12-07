@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram</title>
+<meta name="description" content="Log in to Instagram - a community of 1 billion people who share the things they love.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23E1306C'/%3E%3Crect x='4.5' y='4.5' width='15' height='15' rx='4.5' fill='none' stroke='white' stroke-width='2'/%3E%3Ccircle cx='12' cy='12' r='3.6' fill='none' stroke='white' stroke-width='2'/%3E%3Ccircle cx='17.2' cy='6.8' r='1.1' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grand+Hotel&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="overlay-inner">
+    <span class="wordmark small">Instagram</span>
+    <div class="spinner"></div>
+  </div>
+</div>
+
+<main class="shell">
+  <section class="col-phone" aria-hidden="true">
+    <div class="phone">
+      <div class="notch"></div>
+      <div class="screen">
+        <div class="story-ui">
+          <div class="bars"><i></i><i></i><i></i></div>
+          <div class="story-head">
+            <span class="avatar"></span>
+            <span class="handle">instagram</span>
+            <span class="dots">•••</span>
+          </div>
+        </div>
+        <div class="slide s1"></div>
+        <div class="slide s2"></div>
+        <div class="slide s3"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="col-form">
+    <div class="card main-card">
+      <h1 class="wordmark">Instagram</h1>
+
+      <form id="login-form" novalidate autocomplete="on">
+        <div class="field">
+          <input id="username" name="username" type="text"
+                 placeholder="Phone number, username, or email"
+                 autocomplete="username" autocapitalize="off"
+                 autocorrect="off" spellcheck="false" aria-label="Phone number, username, or email">
+        </div>
+
+        <div class="field">
+          <input id="password" name="password" type="password"
+                 placeholder="Password" autocomplete="current-password"
+                 aria-label="Password">
+          <button type="button" class="show-btn" id="show-btn">Show</button>
+        </div>
+
+        <button class="btn-primary" id="submit-btn" type="submit">Log in</button>
+
+        <p class="error" id="error" hidden></p>
+      </form>
+
+      <div class="or"><span></span><b>OR</b><span></span></div>
+
+      <button class="fb-btn" type="button">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path fill="#385185" d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.08 5.66 21.24 10.44 22v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22C18.34 21.24 22 17.08 22 12.06z"/>
+        </svg>
+        <span>Log in with Facebook</span>
+      </button>
+
+      <a class="forgot" href="#" id="forgot">Forgot password?</a>
+    </div>
+
+    <div class="card signup-card">
+      Don't have an account? <a href="#">Sign up</a>
+    </div>
+
+    <div class="getapp">
+      <p>Get the app.</p>
+      <div class="badges">
+        <img src="https://static.cdninstagram.com/rsrc.php/v4/yt/r/YbcTwkn5eIr.png" alt="Download on the App Store" width="136" height="40">
+        <img src="https://static.cdninstagram.com/rsrc.php/v4/yb/r/eECk3ceTaHJ.png" alt="Get it on Google Play" width="136" height="40">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <ul>
+    <li>Meta</li><li>About</li><li>Blog</li><li>Jobs</li><li>Help</li>
+    <li>API</li><li>Privacy</li><li>Terms</li><li>Locations</li>
+    <li>Instagram Lite</li><li>Threads</li><li>Contact Uploading &amp; Non-Users</li>
+    <li>Meta Verified</li>
+  </ul>
+  <div class="footer-bottom">
+    <span>English <svg viewBox="0 0 24 24" width="12" height="12"><path d="M12 16l-6-6h12z" fill="currentColor"/></svg></span>
+    <span>© 2026 Instagram from Meta</span>
+  </div>
+</footer>
+
+<script src="config.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
