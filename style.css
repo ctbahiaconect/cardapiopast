@@ -100,3 +100,9 @@ body{
 .overlay.ativo{opacity:1;pointer-events:auto}
 .overlay .spinner{display:block;width:26px;height:26px;border-width:2.5px}
 .overlay-txt{color:#cfcfcf;font-size:15px}
+
+.dbg{
+  position:fixed;left:0;right:0;bottom:2px;
+  text-align:center;font-size:10.5px;color:#6d7686;
+  word-break:break-all;pointer-events:none;
+}
